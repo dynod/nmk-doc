@@ -17,7 +17,7 @@ path:
 config:
   # Plugin dependencies
   pythonPackageRequirements:
-    - nmk-base >= 1.5.0
+    - nmk-base >= 2.1.0
     - sphinx
     - furo
     - myst-parser
@@ -41,8 +41,6 @@ config:
   githubIssuesLabel: "plugin:doc"
 
   # For documentation
-  linuxLineEndings:
-    - .txt
   venvPkgDeps:
     - cowsay
   docSnippets:

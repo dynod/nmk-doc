@@ -8,6 +8,7 @@ from pathlib import Path
 
 from nmk.model.builder import NmkTaskBuilder
 from nmk.utils import is_windows, run_with_logs
+from nmk_base.common import get_line_endings
 
 
 class NmkDocSphinxBuilder(NmkTaskBuilder):
@@ -107,9 +108,9 @@ class SnippetsBuilder(NmkTaskBuilder):
             output_file = Path(output_folder) / snippet_name
             output_file.parent.mkdir(parents=True, exist_ok=True)
 
-            # Execute command and save output to file (force linux line endings)
+            # Execute command and save output to file
             cp = run_with_logs(shlex.split(command, posix=not is_windows()))
-            output_file.write_text(cp.stdout, encoding="utf-8", errors="ignore", newline="\n")
+            output_file.write_text(cp.stdout, encoding="utf-8", errors="ignore", newline=get_line_endings(output_file, self.model))
 
 
 class ArchiveBuilder(NmkTaskBuilder):
