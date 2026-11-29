@@ -1,4 +1,4 @@
-# Changelog
+# 📝 Changelog
 
 Here are listed all the meaningfull changes done on **`nmk-doc`** since version 1.0
 
@@ -8,7 +8,17 @@ Only interface and important behavior changes are listed here.
 The fully detailed changelog is also available on [Github](https://github.com/dynod/nmk-doc/releases)
 ```
 
-## Release 1.4.0
+## Release 2.0
+
+### Supported python versions
+
+- Added support for <font color="green">Python 3.15</font>
+
+### Breaking changes
+
+- Removed support for <font color="red">Python 3.10</font>
+
+## Release 1.4
 
 - Config items update:
   - added {ref}`${docHtmlStaticPath}<docHtmlStaticPath>`, {ref}`${docHtmlStaticPaths}<docHtmlStaticPaths>` and {ref}`${docHtmlStaticFiles}<docHtmlStaticFiles>` items to handle extra static resources to be bundled in the documentation
@@ -16,7 +26,7 @@ The fully detailed changelog is also available on [Github](https://github.com/dy
 - Added {ref}`customizations<customization>`:
   - open external links in a new browser tab
 
-## Release 1.3.0
+## Release 1.3
 
 - Config items update:
   - added {ref}`${plantUmlDefaultFormat}<plantUmlDefaultFormat>` to specifically identify (and override) default output format for **PlantUml**
@@ -24,7 +34,7 @@ The fully detailed changelog is also available on [Github](https://github.com/dy
 - Tasks update:
   - added {ref}`doc.package<doc.package>` task to bundle the built documentation in a ZIP archive
 
-## Release 1.2.0
+## Release 1.2
 
 - Config items update:
   - added {ref}`config items<snippetsConfig>` related to snippets generation

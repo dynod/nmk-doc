@@ -1,4 +1,4 @@
-# Contributions
+# 🤝 Contributions
 
 The **`nmk-doc`** plugin contributes to **`nmk`** features as described below.
 
