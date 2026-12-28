@@ -92,6 +92,15 @@ config:
   # Clean pattern for documentation artifacts
   docArtifactsCleanPattern: "*-doc.zip"
 
+  # Contribute to project documentation metadata (if RTD build is enabled)
+  projectDocumentation:
+    __resolver__: nmk_base.resolvers.MultiStrChoiceResolver
+    params:
+      key: ${docRTDDisabled}
+      choices:
+        False: https://${projectName}.readthedocs.io/
+      default: ""
+
 tasks:
   # Generate sphinx configuration file
   doc.config:

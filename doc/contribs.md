@@ -32,3 +32,9 @@ This badge is enabled unless {ref}`${docRTDDisabled}<docRTDDisabled>` config ite
 It also contributes the {ref}`${plantUmlVsCodeSettings}<plantUmlVsCodeSettings>` VSCode settings.
 
 > **Note:** enabled only if [**`nmk-vscode`** plugin](https://nmk-vscode.readthedocs.io/) is used in the nmk project
+
+## Project metadata
+
+The **`nmk-doc`** plugin contributes to [${projectDocumentation}](https://nmk-base.readthedocs.io/en/stable/config.html#projectdescription) with the link to the generated documentation on [readthedocs](https://readthedocs.org) site (only if {ref}`${docRTDDisabled}<docRTDDisabled>` is `False`).
+
+_<span style="color:green">Added in version 2.0.1</span>_

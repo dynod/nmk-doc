@@ -26,6 +26,7 @@ dependencies = [
     "myst-parser",
 ]
 description = "Documentation handling plugin for nmk build system"
+license = "MIT"
 
 [[project.authors]]
 name = "The dynod project"
@@ -37,10 +38,8 @@ name = "The dynod project"
 file = "README.md"
 content-type = "text/markdown"
 
-[project.license]
-text = "MIT License"
-
 [project.urls]
+Documentation = "https://nmk-doc.readthedocs.io/"
 Homepage = "https://github.com/dynod/nmk-doc"
 Repository = "https://github.com/dynod/nmk-doc"
 Issues = "https://github.com/dynod/nmk/issues?q=is%3Aopen+is%3Aissue+label%3Aplugin%3Adoc"

@@ -7,7 +7,7 @@ refs:
   - src/nmk_doc/plugin.yml
   - <workspace>/shared.yml
   - workspace:
-      local: ../../../../shared
+      local: ../../shared
       remote: github://dynod/workspace/main/shared
 
 # Python path for locally defined tasks
@@ -15,6 +15,8 @@ path:
   - src
 
 config:
+  projectDescription: Documentation handling plugin for nmk build system
+
   # Plugin dependencies
   pythonPackageRequirements:
     - nmk-base >= 2.1.0
@@ -25,7 +27,6 @@ config:
   # Extra project data
   pythonProjectFileItems:
     project:
-      description: Documentation handling plugin for nmk build system
       entry-points:
         buildenv_template: # buildenv >=2 template
           nmk.doc: nmk_doc._buildenv.template:NmkDocProjectTemplate
